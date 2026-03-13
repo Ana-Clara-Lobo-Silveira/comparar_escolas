@@ -1,0 +1,11 @@
+  exemplo(){
+    console.log(`${this.codigo}`)
+    console.log(`${this.cidade}`)
+    console.log(`${this.idade}`)
+    console.log(`${this.qtdeCursos}`)
+    console.log(`${this.statusFuncionamento}`)
+  }
+
+
+const e1 = new Senai(1,"americo",2000,100)
+e1.exemplo()

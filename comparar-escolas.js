@@ -20,8 +20,8 @@ class Senai {
   fecharEscola() {
     this.statusFuncionamento = false;
   }
-}
 
+}
 /* 🚨NÃO ALTERAR A CLASSE 🚨 */
 
 
@@ -31,9 +31,34 @@ class Senai {
 
 
 /* ===== OBTER ELEMENTOS ===== */
+const input01 = document.getElementsByClassName('unidade__input unidadeA__cidade');
+const input02 = document.getElementsByClassName('unidade__input unidadeA__codigo');
+const input03 = document.getElementsByClassName('unidade__input unidadeA__ano');
+const input04 = document.getElementsByClassName('unidade__input unidadeA__cursos');
+
+const input05 = document.getElementsByClassName('unidade__input unidadeB__cidade');
+const input06 = document.getElementsByClassName('unidade__input unidadeB__codigo');
+const input07 = document.getElementsByClassName('unidade__input unidadeB__ano');
+const input08 = document.getElementsByClassName('unidade__input unidadeB__cursos');
 
 
 /* ===== FUNÇÃO DE VALIDAÇÃO ===== */
+const validacao = () => {
+  const eA2 = parseFloat(input02.value);
+  const eA3 = parseFloat(input03.value);
+  const eA4 = parseFloat(input04.value);
+  const eB6 = parseFloat(input06.value);
+  const eB7 = parseFloat(input07.value);
+  const eB8 = parseFloat(input08.value);
+
+  console.log(eA2)
+
+  if (isNaN(eA2)||isNaN(eA3)||isNaN(eA4)||isNaN(eB6)||isNaN(eB7)||isNaN(eB8)){
+
+  }
+
+
+}
 
 
 /* ===== INSTANCIAR ESCOLA A ===== */
