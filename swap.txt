@@ -9,3 +9,27 @@
 
 const e1 = new Senai(1,"americo",2000,100)
 e1.exemplo()
+
+
+const botao1 = document.querySelectorAll('.unidadeA__instanciar')
+console.log(botao1)
+
+if (botao1.lenght > 0){
+  const input01 = document.getElementsByClassName('unidade__input unidadeA__cidade');
+  const input02 = document.getElementsByClassName('unidade__input unidadeA__codigo');
+  const input03 = document.getElementsByClassName('unidade__input unidadeA__ano');
+  const input04 = document.getElementsByClassName('unidade__input unidadeA__cursos');
+  const validacao = () => {
+    const eA2 = parseFloat(input02.value);
+    const eA3 = parseFloat(input03.value);
+    const eA4 = parseFloat(input04.value);
+  }
+}
+
+function verificar(){
+  if (eA1 === ''||eA2 === ''||eA3 === ''||eA4 === ''){
+    resultado1.textContent = ('000');
+  } 
+  else{
+    alert('ana, não')
+  }}

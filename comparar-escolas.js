@@ -28,51 +28,41 @@ class Senai {
 
 /* SUGESTÃO DE LÓGICA PARA O DESENVOLVIMENTO */
 
-const botao1 = document.querySelectorAll('.unidadeA__instanciar')
-console.log(botao1)
 
-if (botao1.lenght > 0){
-  const input01 = document.getElementsByClassName('unidade__input unidadeA__cidade');
-  const input02 = document.getElementsByClassName('unidade__input unidadeA__codigo');
-  const input03 = document.getElementsByClassName('unidade__input unidadeA__ano');
-  const input04 = document.getElementsByClassName('unidade__input unidadeA__cursos');
-  const validacao = () => {
-    const eA2 = parseFloat(input02.value);
-    const eA3 = parseFloat(input03.value);
-    const eA4 = parseFloat(input04.value);
-  }
-}
 /* ===== OBTER ELEMENTOS ===== */
-// const input01 = document.getElementsByClassName('unidade__input unidadeA__cidade');
-// const input02 = document.getElementsByClassName('unidade__input unidadeA__codigo');
-// const input03 = document.getElementsByClassName('unidade__input unidadeA__ano');
-// const input04 = document.getElementsByClassName('unidade__input unidadeA__cursos');
+const input01 = document.getElementsByClassName('.unidadeA__cidade');
+const input02 = document.getElementsByClassName('.unidadeA__codigo');
+const input03 = document.getElementsByClassName('.unidadeA__ano');
+const input04 = document.getElementsByClassName('.unidadeA__cursos');
 
-// const input05 = document.getElementsByClassName('unidade__input unidadeB__cidade');
-// const input06 = document.getElementsByClassName('unidade__input unidadeB__codigo');
-// const input07 = document.getElementsByClassName('unidade__input unidadeB__ano');
-// const input08 = document.getElementsByClassName('unidade__input unidadeB__cursos');
+const input05 = document.getElementsByClassName('.unidadeB__cidade');
+const input06 = document.getElementsByClassName('.unidadeB__codigo');
+const input07 = document.getElementsByClassName('.unidadeB__ano');
+const input08 = document.getElementsByClassName('.unidadeB__cursos');
 
-// const resultado = document.getElementsByClassName('unidadeB__mensagem');
+
+const resultado1 = document.getElementsByClassName('.unidadeA__mensagem');
+
+const eA5 = input05.value;
+const eB6 = input06.value;
+const eB7 = input07.value;
+const eB8 = input08.value;
 
 // /* ===== FUNÇÃO DE VALIDAÇÃO ===== */
-// const validacao = () => {
-//   const eA2 = parseFloat(input02.value);
-//   const eA3 = parseFloat(input03.value);
-//   const eA4 = parseFloat(input04.value);
-//   const eB6 = parseFloat(input06.value);
-//   const eB7 = parseFloat(input07.value);
-//   const eB8 = parseFloat(input08.value);
+function verificar(){
+  const eA1 = input01.value;
+  const eA2 = input02.value;
+  const eA3 = input03.value;
+  const eA4 = input04.value;
 
+  if (eA1 === ''||eA2 === ''||eA3 === ''||eA4 === ''){
+    console.log(eA1);
+  } 
+  else{
+    console.log('erro');
+  }}
 
-//   if (isNaN(eA2)||isNaN(eA3)||isNaN(eA4)||isNaN(eB6)||isNaN(eB7)||isNaN(eB8)){
-//     return false;
-//   } else{
-//     return true;
-//   }
-
-
-// }
+const botao1 = document.querySelector('.unidadeA__instanciar').addEventListener('click',verificar);
 
 /* ===== INSTANCIAR ESCOLA A ===== */
 
